@@ -1,5 +1,9 @@
-Old release log:
 
+# Links
+
+* [Game download](http://www.c64.com/)
+
+Old release log:
 ```
 rel-
 
