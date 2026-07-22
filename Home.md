@@ -2,6 +2,7 @@
 # Links
 
 * [Game download](http://www.c64.com/)
+* https://github.com/ice00/jc64
 
 Old release log:
 ```
