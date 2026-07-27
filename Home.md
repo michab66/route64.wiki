@@ -3,6 +3,7 @@
 
 * [Game download](http://www.c64.com/)
 * https://github.com/ice00/jc64
+* Test suite: https://github.com/SingleStepTests/65x02/tree/main/6502
 
 Old release log:
 ```
